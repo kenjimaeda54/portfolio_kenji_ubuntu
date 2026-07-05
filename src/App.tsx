@@ -3,6 +3,7 @@ import Background3D from '@/components/Background3D/Background3D'
 import Toolbar from '@/components/Toolbar/Toolbar'
 import DesktopIcon from '@/components/Desktop/DesktopIcon'
 import Window from '@/components/Window/Window'
+import ChatBot from '@/components/ChatBot/ChatBot'
 import { apps, APP_ICONS, leftApps, rightApps } from '@/data/apps'
 import type { Video } from '@/data/videos'
 
@@ -107,6 +108,8 @@ export default function Desktop() {
           onClose={() => { setProjectViewer(null); closeWindow('project-viewer') }}
           onFocus={() => focusWindow('project-viewer')} defaultPosition={{ x: 260, y: 120 }} />
       )}
+
+      <ChatBot />
 
       <div style={{
         zIndex: 100, display: 'flex', alignItems: 'center', justifyContent: 'center',
