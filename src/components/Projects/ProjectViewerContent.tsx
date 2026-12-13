@@ -14,7 +14,7 @@ export default function ProjectViewerContent({ project }: { project: Video }) {
         Ver código fonte →
       </a>
       {project.video
-        ? <video src={project.video} controls style={{ width: '100%', borderRadius: 8, maxHeight: 300 }} autoPlay />
+        ? <video src={project.video} controls autoPlay muted playsInline preload="metadata" style={{ width: '100%', borderRadius: 8, maxHeight: 300 }} />
         : project.image && <img src={project.image} alt={project.title} style={{ width: '100%', borderRadius: 8, maxHeight: 300, objectFit: 'contain' }} />}
     </div>
   )
