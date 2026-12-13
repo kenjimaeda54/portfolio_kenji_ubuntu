@@ -21,8 +21,8 @@ function MobileOverlay() {
       <img src="/assets/perfil.jpeg" alt="Kenji Maeda"
         style={{ width: 80, height: 80, borderRadius: '50%', objectFit: 'cover' }} />
       <h1 style={{ fontSize: '1.5rem', fontWeight: 700, color: '#fff', margin: 0 }}>Kenji Maeda</h1>
-      <p style={{ fontSize: '0.9rem', color: '#E95420', fontWeight: 500, margin: 0 }}>
-        Engenheiro de Software Mobile
+      <p style={{ fontSize: '0.85rem', color: '#E95420', fontWeight: 500, margin: 0, textAlign: 'center' }}>
+        Mobile e IA para produtos digitais
       </p>
       <div style={{ maxWidth: 360, lineHeight: 1.7, color: '#999', fontSize: '0.82rem', marginTop: 8 }}>
         Para uma melhor experiência, abra este portfólio em um tablet ou desktop.

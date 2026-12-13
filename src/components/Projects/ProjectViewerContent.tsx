@@ -13,7 +13,9 @@ export default function ProjectViewerContent({ project }: { project: Video }) {
       <a href={project.github} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.75rem', color: '#E95420', fontWeight: 500, textDecoration: 'none' }}>
         Ver código fonte →
       </a>
-      <video src={project.path} controls style={{ width: '100%', borderRadius: 8, maxHeight: 250 }} autoPlay />
+      {project.video
+        ? <video src={project.video} controls style={{ width: '100%', borderRadius: 8, maxHeight: 300 }} autoPlay />
+        : project.image && <img src={project.image} alt={project.title} style={{ width: '100%', borderRadius: 8, maxHeight: 300, objectFit: 'contain' }} />}
     </div>
   )
 }

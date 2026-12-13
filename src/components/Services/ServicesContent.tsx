@@ -2,13 +2,13 @@ export default function ServicesContent({ onOpenRecs }: { onOpenRecs: () => void
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 12, padding: '12px 0' }}>
       <div style={{ textAlign: 'center', fontSize: '1rem', color: '#E95420', fontWeight: 600 }}>
-        Transforme sua ideia em realidade
+        Da ideia ao produto em produção
       </div>
       <div style={{ fontSize: '0.82rem', lineHeight: 1.7, color: '#999' }}>
-        Desenvolvimento mobile para startups, empresas e empreendedores.
+        Construo apps rápidos, estáveis e escaláveis, e conecto agentes de IA que resolvem tarefas reais — do protótipo à publicação na loja.
       </div>
       <div style={{ fontSize: '0.82rem', lineHeight: 1.7, color: '#bbb' }}>
-        React Native, Flutter, Android, iOS e integração com Inteligência Artificial.
+        Android/Kotlin, Compose e KMP no mobile; Python, FastAPI, LangChain e n8n para automações e agentes com LLMs.
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 6, margin: '4px 0' }}>
         <div style={{ fontSize: '0.8rem', color: '#6bcb77' }}>✅ Aplicativos publicados na App Store e Google Play</div>

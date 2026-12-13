@@ -1,6 +1,6 @@
 export default function SkillsContent() {
-  const skills: string[] = ['Ktor', 'Flutter', 'React Native', 'Jetpack Compose', 'KMP', 'Supabase', 'Firebase', 'Injeção Dependencia', 'MVVM', 'MVI', 'SPM', 'Linux', 'N8N', 'Redux', 'Bloc', 'Riverpod', 'Gradle', 'Retrofit', 'Axios', 'DIO']
-  const colors: string[] = ['#00d4ff','#7b2ff7','#ff6b6b','#ffd93d','#6bcb77','#4d96ff','#ff6b6b','#a78bfa','#34d399','#f472b6','#fbbf24','#60a5fa','#34d399','#f472b6','#a78bfa','#60a5fa','#fbbf24','#00d4ff','#7b2ff7','#ff6b6b']
+  const skills: string[] = ['Kotlin', 'Jetpack Compose', 'KMP', 'Swift', 'SwiftUI', 'Flutter', 'React Native', 'Python', 'FastAPI', 'LangChain', 'LangGraph', 'RAG', 'n8n', 'SQLDelight', 'Supabase', 'Firebase', 'MVVM', 'MVI', 'Clean Architecture', 'JUnit', 'MockK']
+  const colors: string[] = ['#00d4ff','#7b2ff7','#ff6b6b','#ffd93d','#6bcb77','#4d96ff','#ff6b6b','#a78bfa','#34d399','#f472b6','#fbbf24','#60a5fa','#34d399','#f472b6','#a78bfa','#60a5fa','#fbbf24','#00d4ff','#7b2ff7','#ff6b6b','#6bcb77']
   return (
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center', paddingTop: 20 }}>
       {skills.map((skill, index) => (
