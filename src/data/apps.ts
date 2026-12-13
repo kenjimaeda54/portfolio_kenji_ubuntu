@@ -1,4 +1,4 @@
-import { User, Zap, MessageSquareText, FolderOpen, Wrench, Send, Image, FileText } from 'lucide-react'
+import { User, Zap, MessageSquareText, FolderOpen, Wrench, Send, Image } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
 export interface AppConfig {
@@ -9,7 +9,7 @@ export interface AppConfig {
 
 export const APP_ICONS: Record<string, LucideIcon> = {
   profile: User, skills: Zap, recs: MessageSquareText,
-  projects: FolderOpen, services: Wrench, contact: Send, photos: Image, articles: FileText,
+  projects: FolderOpen, services: Wrench, contact: Send, photos: Image,
 }
 
 export const apps: AppConfig[] = [
@@ -20,7 +20,6 @@ export const apps: AppConfig[] = [
   { id: 'services', label: 'Serviços', color: '#AEA79F' },
   { id: 'contact', label: 'Contato', color: '#E95420' },
   { id: 'photos', label: 'Fotos', color: '#77216F' },
-  { id: 'articles', label: 'Artigos', color: '#AEA79F' },
 ]
 
 export const leftApps: AppConfig[] = apps.slice(0, 4)

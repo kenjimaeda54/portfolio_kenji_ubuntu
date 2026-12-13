@@ -39,7 +39,7 @@ Os arquivos estáticos serão gerados na pasta `dist/`.
 
 - Interface desktop simulada com ícones, janelas e dock
 - Background 3D com partículas animadas
-- Seções: Perfil, Habilidades, Recomendações, Projetos, Serviços, Contato, Fotos, Artigos
+- Seções: Perfil, Habilidades, Recomendações, Projetos, Serviços, Contato, Fotos
 - Visualizador de fotos e projetos (com imagens dos repositórios) em janelas modais
 - Barra de ferramentas com relógio, data e informações do sistema
 - Responsivo — recomenda visualização em tablet ou desktop (largura mínima de 900px)

@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { User, Zap, MessageSquareText, FolderOpen, Wrench, Send, Image, FileText, Monitor } from 'lucide-react'
+import { User, Zap, MessageSquareText, FolderOpen, Wrench, Send, Image, Monitor } from 'lucide-react'
 import type { AppConfig } from '@/data/apps'
 
 const ICON_MAP: Record<string, React.ComponentType<{ size?: number; color?: string; strokeWidth?: number }>> = {
   profile: User, skills: Zap, recs: MessageSquareText,
-  projects: FolderOpen, services: Wrench, contact: Send, photos: Image, articles: FileText,
+  projects: FolderOpen, services: Wrench, contact: Send, photos: Image,
 }
 
 export default function DesktopIcon({ app, onClick }: { app: AppConfig; onClick: () => void }) {

@@ -8,7 +8,6 @@ import ServicesContent from '../Services/ServicesContent'
 import ContactContent from '../Contact/ContactContent'
 import PhotosContent from '../Photos/PhotosContent'
 import PhotoViewerContent from '../Photos/PhotoViewerContent'
-import ArticlesContent from '../Articles/ArticlesContent'
 import type { AppConfig } from '@/data/apps'
 import type { Video } from '@/data/videos'
 
@@ -35,7 +34,6 @@ const WINDOW_SIZES: Record<string, { width: number; height: number }> = {
   photos: { width: 620, height: 460 },
   'photo-viewer': { width: 860, height: 640 },
   'project-viewer': { width: 620, height: 520 },
-  articles: { width: 560, height: 400 },
 }
 
 const DEFAULT_SIZE = { width: 520, height: 400 }
@@ -104,7 +102,6 @@ export default function Window({ app, isFocused, onClose, onFocus, onOpenRecs, o
         {app.id === 'photos' && <PhotosContent onOpenPhoto={onOpenPhoto || (() => {})} />}
         {app.id === 'photo-viewer' && <PhotoViewerContent photo={app.photo || ''} />}
         {app.id === 'project-viewer' && <ProjectViewerContent project={app.project!} />}
-        {app.id === 'articles' && <ArticlesContent />}
       </div>
     </div>
   )
