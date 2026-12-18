@@ -1,6 +1,6 @@
 # Kenji Maeda — Portfolio
 
-Portfolio interativo com interface inspirada no Ubuntu, desenvolvido para apresentar projetos, habilidades e experiências como Engenheiro de Software Mobile.
+Portfolio interativo com interface inspirada no Ubuntu, desenvolvido para apresentar projetos, habilidades e experiências como **Engenheiro Mobile & IA** (Android/Kotlin, agentes e RAG com Python/FastAPI/LangChain).
 
 ## Tecnologias
 
@@ -13,10 +13,10 @@ Portfolio interativo com interface inspirada no Ubuntu, desenvolvido para aprese
 
 ```bash
 # Clone o repositório
-git clone https://github.com/kenjimaeda54/portifolio_kenji_ubuntu.git
+git clone https://github.com/kenjimaeda54/portfolio_kenji_ubuntu.git
 
 # Acesse a pasta
-cd portifolio
+cd portfolio_kenji_ubuntu
 
 # Instale as dependências
 npm install
